@@ -1,0 +1,4 @@
+.build/
+Souffleur.app/
+.DS_Store
+.swiftpm/
